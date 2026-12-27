@@ -3,7 +3,7 @@
     "Author": "Basti",
     "Name": "Hotbar Copy Char Sync (Experimental)",
     "InternalName": "HotbarCopyCharSync",
-    "AssemblyVersion": "0.3.11.0",
+    "AssemblyVersion": "0.3.12.0",
     "Description": "Kopiert Hotbars, Makros, Keybinds und HUD-Layout vom Hauptchar auf die anderen Chars.\n\nEN: Copies hotbars, macros, keybinds and HUD layout between characters.\nManual macro (K = source class, Q = source bar, Z = target bar):\n/hotbar display <Z> on\n/hotbar copy <K> <Q> current <Z>\n/wait 20\n/hotbar display <Z> off\n\nMakro-Vorlage von Hand (K = Quellklasse, Q = Quell-Leiste, Z = Ziel-Leiste):\n/kommandomenü anzeigen <Z> ein\n/kommandomenü kopieren <K> <Q> aktuell <Z>\n/wait 20\n/kommandomenü anzeigen <Z> aus",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
