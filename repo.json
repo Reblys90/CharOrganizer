@@ -3,7 +3,7 @@
     "Author": "R3BLY5",
     "Name": "Char Organizer (Experimental)",
     "InternalName": "HotbarCopyCharSync",
-    "AssemblyVersion": "0.3.19.0",
+    "AssemblyVersion": "0.3.20.0",
     "Description": "Hotbars, Makros, HUD und Ausrüstungssets verwalten, zwischen Charakteren abgleichen und sichern.\n\nEN: Manage, sync and back up hotbars, macros, HUD and gear sets across your characters.\n\nBefehle / Commands: /charorg, /phcs",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
