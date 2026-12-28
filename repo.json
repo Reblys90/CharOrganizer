@@ -1,17 +1,17 @@
 [
   {
-    "Author": "Basti",
-    "Name": "Hotbar Copy Char Sync (Experimental)",
+    "Author": "R3BLY5",
+    "Name": "Char Organizer (Experimental)",
     "InternalName": "HotbarCopyCharSync",
     "AssemblyVersion": "0.3.14.0",
-    "Description": "Kopiert Hotbars, Makros, Keybinds und HUD-Layout vom Hauptchar auf die anderen Chars.\n\nEN: Copies hotbars, macros, keybinds and HUD layout between characters.\nManual macro (K = source class, Q = source bar, Z = target bar):\n/hotbar display <Z> on\n/hotbar copy <K> <Q> current <Z>\n/wait 20\n/hotbar display <Z> off\n\nMakro-Vorlage von Hand (K = Quellklasse, Q = Quell-Leiste, Z = Ziel-Leiste):\n/kommandomenü anzeigen <Z> ein\n/kommandomenü kopieren <K> <Q> aktuell <Z>\n/wait 20\n/kommandomenü anzeigen <Z> aus",
+    "Description": "Hotbars, Makros, HUD und Ausrüstungssets verwalten, zwischen Charakteren abgleichen und sichern.\n\nEN: Manage, sync and back up hotbars, macros, HUD and gear sets across your characters.\n\nBefehle / Commands: /charorg, /phcs",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "Hotbar, macro & HUD layout copy/sync between characters, backup, templates / Kommandomenü, Makros, Leisten, Berufe kopieren.",
+    "Punchline": "Hotbars, Makros, HUD und Sets verwalten, abgleichen und sichern / Manage, sync and back up your characters.",
     "AcceptsFeedback": true,
     "CategoryTags": [
       "ui",
@@ -45,9 +45,13 @@
       "alt",
       "twink",
       "phcs",
-      "hotbarsync"
+      "hotbarsync",
+      "organizer",
+      "char organizer",
+      "hotbar copy"
     ],
     "RepoUrl": "https://github.com/Reblys90/PHCS-Test",
+    "IconUrl": "https://raw.githubusercontent.com/Reblys90/PHCS-Test/main/icon.png",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Reblys90/PHCS-Test/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Reblys90/PHCS-Test/main/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Reblys90/PHCS-Test/main/latest.zip"
