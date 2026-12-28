@@ -3,7 +3,7 @@
     "Author": "R3BLY5",
     "Name": "Char Organizer (Experimental)",
     "InternalName": "HotbarCopyCharSync",
-    "AssemblyVersion": "0.3.35.0",
+    "AssemblyVersion": "0.3.36.0",
     "Description": "Bringt Ordnung in deine Charaktere: Leisten, Makros, HUD und Ausrüstungssets verwalten, abgleichen und sichern. Mit Craft- und Klassen-Makros, frei wählbaren Makrosymbolen und Reitern, die du nach Bedarf ausblendest.\n\nEN: Keep your characters tidy: manage, sync and back up hotbars, macros, HUD and gear sets. Includes crafting and class macros, custom macro icons and tabs you can hide.\n\nBefehle / Commands: /charorg, /phcs",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
