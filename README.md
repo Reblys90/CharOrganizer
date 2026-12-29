@@ -10,14 +10,16 @@ Dalamud-Plugin für FINAL FANTASY XIV, das Ordnung in deine Charaktere bringt: L
 
 ## Installation
 
-1. Im Spiel `/xlsettings` eingeben und den Reiter **Experimental** öffnen.
-2. Unter **Custom Plugin Repositories** diese Adresse eintragen, mit **+** hinzufügen und speichern:
+1. Im Spiel mit **Esc** das Systemmenü öffnen und **Dalamud-Einstellungen** wählen (oder `/xlsettings` eingeben). Dort in den Reiter **Experimentell** gehen, auf Englisch „Experimental“.
+2. Unter **Drittanbieter-Quellen** („Custom Plugin Repositories“) diese Adresse eintragen, mit **+** hinzufügen und speichern:
    ```
    https://raw.githubusercontent.com/Reblys90/PHCS-Test/main/repo.json
    ```
-3. `/xlplugins` öffnen, nach **Char Organizer** suchen und installieren.
+3. Im Systemmenü **Dalamud Plugins** wählen (oder `/xlplugins` eingeben), nach **Char Organizer** suchen und installieren.
 
-Öffnen mit `/charorg` oder `/phcs`. Updates kommen über `/xlplugins`.
+**Öffnen:** im Plugin-Installer unter „Installierte Plugins“ bei Char Organizer auf den Knopf zum Öffnen klicken, oder `/charorg` bzw. `/phcs` eingeben.
+
+**Aktualisieren:** im Plugin-Installer auf „Plugins aktualisieren“ klicken.
 
 Eine Kurzanleitung gibt es auch im Spiel: **?** in der Titelzeile oder „Einstellungen“ → „Anleitung öffnen“.
 
@@ -54,6 +56,52 @@ Es entstehen normale Spiel-Makros. Sie laufen auch ohne das Plugin, und jeden Te
 - **Strg + Ziehen** verschiebt, tauscht oder entfernt Inhalte einer Leiste.
 - **„Bearbeiten: an / aus“** in der Titelzeile bestimmt, ob die Leistensperre des Spiels beachtet wird.
 - **„Zurück“** nimmt bis zu 10 Änderungen an den Leisten zurück.
+
+### Einstellungen
+
+- **Größe:** global für alle Seiten. Oben auf jeder Seite lässt sich eine eigene Größe wählen, die vorgeht.
+- **Reiter anzeigen:** Reiter und Unterreiter ein- und ausblenden.
+- **Schalter in der Server-Infoleiste:** „CO: an/aus“ neben Uhrzeit und Welt, um das Bearbeiten ohne Fenster umzuschalten.
+- **Beim Einloggen fragen:** meldet sich, wenn ein Char von der Quelle abweicht.
+- **Beim Ausloggen automatisch kopieren:** überträgt ohne Rückfrage, sobald du den Quell-Char ausloggst.
+
+## Neu in den letzten Versionen
+
+<!-- neu:start (kommt automatisch aus CHANGELOG.md) -->
+
+**0.3.59**
+- README: Installation auch über das Menü im Spiel, Einstellungen erklärt, Neuerungen je Version; dieselben stehen im Plugin-Installer
+
+**0.3.58**
+- Größe: Makroraster und feste Breiten wachsen jetzt mit, jede Seite und jedes Fenster ist einstellbar
+- Globale Größe unter Einstellungen, die eigene Größe einer Seite geht vor
+
+**0.3.57**
+- Anleitung: Einführung, Reiter und Unterreiter einzeln aufklappbar
+
+**0.3.56**
+- Kurzanleitung im Spiel, deutsch und englisch: "?" in der Titelzeile oder unter Einstellungen
+- Neues Plugin-Bild
+
+**0.3.55**
+- Zusätze "Experimental" und "Alpha" entfernt, README auf Deutsch und Englisch
+
+**0.3.54**
+- Craft-Makros: "Code löschen" leert die ganze Rotation, mit "Rückgängig"
+
+**0.3.53**
+- Craft-Makros: "Prüfen und aufräumen" erledigt unnötige Zeilen, unpassende Zeilen und Übersetzung in einem Durchgang
+
+**0.3.52**
+- Craft-Makros: unnötige Zeilen auch je Teil löschen; "Rückgängig" gilt auch für entfernte Teile
+
+**0.3.51**
+- Craft-Makros: "Unnötige Zeilen löschen" wirkt mit einem Klick, "Auswählen" zeigt die Liste; auch die Trennzeile --- lässt sich löschen
+
+**0.3.50**
+- Symbolauswahl: Reiter "Scheine" nur noch mit Scheinen, getrennt nach Handwerker, Sammler und Himmelsstadt
+
+<!-- neu:ende -->
 
 ## Fehler oder Wunsch?
 
