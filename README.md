@@ -38,7 +38,7 @@ Eine Kurzanleitung gibt es auch im Spiel: **?** in der Titelzeile oder „Einste
 | **Sets** | Ausrüstungssets sortieren, gruppieren und als Menü auf die Leiste legen |
 | **Sicherung** | Sichern, wiederherstellen, als ZIP speichern und auf einem anderen PC einspielen |
 
-Reiter, die du nicht brauchst, blendest du unter „Einstellungen“ aus.
+Reiter, die du nicht brauchst, blendest du unter „Einstellungen“ aus. Dort stellst du auch die Größe für alles ein, jede Seite kann zusätzlich ihre eigene haben.
 
 ### Craft-Makros
 

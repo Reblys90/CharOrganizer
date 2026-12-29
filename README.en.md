@@ -40,7 +40,7 @@ The interface is German on a German game client and English on all others.
 | **Sets** | Sort and group gear sets, and put them on a hotbar as a menu |
 | **Backup** | Back up, restore, save as ZIP and load it on another PC |
 
-Hide the tabs you don't need under "Settings".
+Hide the tabs you don't need under "Settings". The global size is there too, and every page can have its own.
 
 ### Craft macros
 
