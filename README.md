@@ -19,6 +19,8 @@ Dalamud-Plugin für FINAL FANTASY XIV, das Ordnung in deine Charaktere bringt: L
 
 Öffnen mit `/charorg` oder `/phcs`. Updates kommen über `/xlplugins`.
 
+Eine Kurzanleitung gibt es auch im Spiel: **?** in der Titelzeile oder „Einstellungen“ → „Anleitung öffnen“.
+
 ## Erste Schritte
 
 1. **Sichern:** „Sicherung“ → „Sicherungen verwalten …“ → „Als ZIP speichern“, dort „alle Chars“ wählen.

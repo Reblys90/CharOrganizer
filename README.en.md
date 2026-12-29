@@ -19,6 +19,8 @@ A Dalamud plugin for FINAL FANTASY XIV that keeps your characters tidy: manage h
 
 Open it with `/charorg` or `/phcs`. Updates arrive through `/xlplugins`.
 
+There is also a short guide in game: **?** in the title bar or "Settings" → "Open guide".
+
 The interface is German on a German game client and English on all others.
 
 ## First steps
