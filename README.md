@@ -17,6 +17,8 @@ Dalamud-Plugin für FINAL FANTASY XIV, das Ordnung in deine Charaktere bringt: L
    ```
 3. Im Systemmenü **Dalamud Plugins** wählen (oder `/xlplugins` eingeben), nach **Char Organizer** suchen und installieren.
 
+> **Eine Adresse für alles:** Über diese Adresse findest du [alle Plugins von Reblys](https://github.com/Reblys90/PluginControl#alle-plugins-von-reblys) im Installer, auch neue. Jedes lässt sich einzeln installieren. Mit [Plugin Control](https://github.com/Reblys90/PluginControl) kannst du sie alle an einem Ort verwalten, sie erscheinen dort automatisch.
+
 **Öffnen:** im Plugin-Installer unter „Installierte Plugins“ bei Char Organizer auf den Knopf zum Öffnen klicken, oder `/charorg` eingeben.
 
 **Aktualisieren:** im Plugin-Installer auf „Plugins aktualisieren“ klicken.
@@ -37,7 +39,7 @@ Eine Kurzanleitung gibt es auch im Spiel: **?** in der Titelzeile oder „Einste
 | **Chars** | Bekannte Chars und die voreingestellte Quelle |
 | **Anzeigen** | Leisten und HUD-Elemente mit der Maus verschieben, ausrichten und in der Form ändern, Zwischenstände speichern |
 | **Makros** | Leisten-, Craft- und Klassen-Makros anlegen, Makros sortieren und bearbeiten |
-| **Sets** | Ausrüstungssets sortieren, gruppieren und als Menü auf die Leiste legen |
+| **Sets** | Ausrüstungssets sortieren und mit der Maus zwischen Gruppen verschieben (**Sets** → **Gruppen** → **Gruppen verwalten**) |
 | **Sicherung** | Sichern, wiederherstellen, als ZIP speichern und auf einem anderen PC einspielen |
 
 Reiter, die du nicht brauchst, blendest du unter „Einstellungen“ aus. Dort stellst du auch die Größe für alles ein, jede Seite kann zusätzlich ihre eigene haben.
@@ -118,8 +120,8 @@ Es entstehen normale Spiel-Makros. Sie laufen auch ohne das Plugin, und jeden Te
 <!-- neu:start (kommt automatisch aus CHANGELOG.md) -->
 
 **Letzte Anpassungen** (29.12.2026)
-- **Neu:** Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel
-- **Verbesserungen:** Übersichtlichere Set-Liste und Oberfläche, Größe je Seite und Fenster einstellbar
+- **Neu:** Sets mit der Maus in eine andere Gruppe ziehen und Gruppen umordnen, Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel
+- **Verbesserungen:** Übersichtlichere Set-Liste und Oberfläche, Größe je Seite und Fenster einstellbar, Reiter "Set-Menüs" entfernt (angelegte Makros bleiben)
 - **Hotfix:** Umrandung beim Ziehen aus Spielfenstern erscheint jetzt auch wirklich, abgeschnittene Knöpfe und schiefe Beschriftungen korrigiert
 
 <!-- neu:ende -->

@@ -17,6 +17,8 @@ A Dalamud plugin for FINAL FANTASY XIV that keeps your characters tidy: manage h
    ```
 3. Choose **Dalamud Plugins** in the system menu (or type `/xlplugins`), search for **Char Organizer** and install it.
 
+> **One address for everything:** this address shows [all plugins by Reblys](https://github.com/Reblys90/CharOrganizer/blob/main/README.en.md#all-plugins-by-reblys) in the installer, new ones too. Each can be installed on its own. With [Plugin Control](https://github.com/Reblys90/PluginControl) you can manage them all in one place, they appear there automatically.
+
 **Open:** in the plugin installer under "Installed Plugins", click the open button at Char Organizer, or type `/charorg`.
 
 **Update:** click "Update plugins" in the plugin installer.
@@ -39,7 +41,7 @@ The interface is German on a German game client and English on all others.
 | **Chars** | Known characters and the default source |
 | **HUD** | Move, align and reshape hotbars and HUD elements with the mouse, save layout points |
 | **Macros** | Create bar, craft and class macros, sort and edit macros |
-| **Sets** | Sort and group gear sets, and put them on a hotbar as a menu |
+| **Sets** | Sort gear sets and drag them between groups (**Sets** → **Groups** → **Manage groups**) |
 | **Backup** | Back up, restore, save as ZIP and load it on another PC |
 
 Hide the tabs you don't need under "Settings". The global size is there too, and every page can have its own.
@@ -120,8 +122,8 @@ The result is a set of normal game macros. They work without the plugin, and you
 <!-- neu:start (generated from CHANGELOG.md) -->
 
 **Latest changes** (2026-12-29)
-- **New:** Target slot is outlined when dragging from the macro or actions menu, short in-game guide
-- **Improvements:** Clearer gear set list and interface, adjustable size per page and window
+- **New:** Drag gear sets into another group and reorder groups, target slot is outlined when dragging from the macro or actions menu, short in-game guide
+- **Improvements:** Clearer gear set list and interface, adjustable size per page and window, "Set menus" tab removed (macros already created stay)
 - **Hotfix:** Outline when dragging from game windows now actually appears, fixed cut-off buttons and misaligned labels
 
 <!-- neu:ende -->
