@@ -21,6 +21,8 @@ A Dalamud plugin for FINAL FANTASY XIV that keeps your characters tidy: manage h
 
 **Open:** in the plugin installer under "Installed Plugins", click the open button at Char Organizer, or type `/charorg`.
 
+With [Plugin Control](https://github.com/Reblys90/PluginControl) you can also use all of Char Organizer in its tab, without a separate window.
+
 **Update:** click "Update plugins" in the plugin installer.
 
 There is also a short guide in game: **?** in the title bar or "Settings" → "Open guide".
@@ -39,7 +41,7 @@ The interface is German on a German game client and English on all others.
 |---|---|
 | **Sync** | Copy hotbars, macros, keybinds and HUD from a character, template or backup to other characters: everything, a selection, or only certain jobs and roles. Keybinds only for characters that are not logged in |
 | **Chars** | Known characters and the default source |
-| **HUD** | Move, align and reshape hotbars and HUD elements with the mouse, save layout points |
+| **HUD** | Show and hide hotbars, move, align and reshape hotbars and HUD elements with the mouse, save layout points |
 | **Macros** | Create bar, craft and class macros, sort and edit macros |
 | **Sets** | Sort gear sets and drag them between groups (**Sets** → **Groups** → **Manage groups**) |
 | **Backup** | Back up, restore, save as ZIP and load it on another PC |
@@ -126,7 +128,7 @@ The result is a set of normal game macros. They work without the plugin, and you
 <!-- neu:start (generated from CHANGELOG.md) -->
 
 **Latest changes** (2026-12-29)
-- **New:** Drag gear sets into another group and reorder groups, target slot is outlined when dragging from the macro or actions menu, short in-game guide
+- **New:** Show and hide hotbars in the plugin, also by right-click, fully usable in the Plugin Control tab, drag gear sets into another group and reorder groups, target slot is outlined when dragging from the macro or actions menu, short in-game guide
 - **Improvements:** Clearer gear set list and interface, adjustable size per page and window, "Set menus" tab removed (macros already created stay)
 - **Hotfix:** Outline when dragging from game windows now actually appears, fixed cut-off buttons and misaligned labels
 

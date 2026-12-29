@@ -21,6 +21,8 @@ Dalamud-Plugin für FINAL FANTASY XIV, das Ordnung in deine Charaktere bringt: L
 
 **Öffnen:** im Plugin-Installer unter „Installierte Plugins“ bei Char Organizer auf den Knopf zum Öffnen klicken, oder `/charorg` eingeben.
 
+Mit [Plugin Control](https://github.com/Reblys90/PluginControl) kannst du Char Organizer auch ganz in dessen Reiter bedienen, ohne eigenes Fenster.
+
 **Aktualisieren:** im Plugin-Installer auf „Plugins aktualisieren“ klicken.
 
 Eine Kurzanleitung gibt es auch im Spiel: **?** in der Titelzeile oder „Einstellungen“ → „Anleitung öffnen“.
@@ -37,7 +39,7 @@ Eine Kurzanleitung gibt es auch im Spiel: **?** in der Titelzeile oder „Einste
 |---|---|
 | **Sync** | Leisten, Makros, Tastenbelegung und HUD von einem Char, einer Vorlage oder einer Sicherung auf andere Chars kopieren: alles, einzeln ausgewählt oder nur für bestimmte Berufe und Rollen. Tastenbelegung nur bei Chars, die nicht eingeloggt sind |
 | **Chars** | Bekannte Chars und die voreingestellte Quelle |
-| **Anzeigen** | Leisten und HUD-Elemente mit der Maus verschieben, ausrichten und in der Form ändern, Zwischenstände speichern |
+| **Anzeigen** | Leisten ein- und ausblenden, Leisten und HUD-Elemente mit der Maus verschieben, ausrichten und in der Form ändern, Zwischenstände speichern |
 | **Makros** | Leisten-, Craft- und Klassen-Makros anlegen, Makros sortieren und bearbeiten |
 | **Sets** | Ausrüstungssets sortieren und mit der Maus zwischen Gruppen verschieben (**Sets** → **Gruppen** → **Gruppen verwalten**) |
 | **Sicherung** | Sichern, wiederherstellen, als ZIP speichern und auf einem anderen PC einspielen |
@@ -124,7 +126,7 @@ Es entstehen normale Spiel-Makros. Sie laufen auch ohne das Plugin, und jeden Te
 <!-- neu:start (kommt automatisch aus CHANGELOG.md) -->
 
 **Letzte Anpassungen** (29.12.2026)
-- **Neu:** Sets mit der Maus in eine andere Gruppe ziehen und Gruppen umordnen, Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel
+- **Neu:** Leisten im Plugin ein- und ausblenden, auch per Rechtsklick, ganz im Reiter von Plugin Control bedienbar, Sets mit der Maus in eine andere Gruppe ziehen und Gruppen umordnen, Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel
 - **Verbesserungen:** Übersichtlichere Set-Liste und Oberfläche, Größe je Seite und Fenster einstellbar, Reiter "Set-Menüs" entfernt (angelegte Makros bleiben)
 - **Hotfix:** Umrandung beim Ziehen aus Spielfenstern erscheint jetzt auch wirklich, abgeschnittene Knöpfe und schiefe Beschriftungen korrigiert
 
