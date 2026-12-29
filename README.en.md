@@ -91,6 +91,7 @@ The result is a set of normal game macros. They work without the plugin, and you
 ### Editing hotbars
 
 - **Ctrl + drag** moves, swaps or removes hotbar contents.
+- **Dragging from the game**, for example from the macro or actions menu: the bar and target slot are outlined, even with the window closed. Can be turned off under "HUD" → "Options".
 - **"Editing: on / off"** in the title bar decides whether the game's hotbar lock is respected.
 - **"Undo"** reverts up to 10 hotbar changes.
 
@@ -114,16 +115,14 @@ The result is a set of normal game macros. They work without the plugin, and you
 - **Ask at login:** tells you when a character differs from the source.
 - **Copy automatically at logout:** copies without asking when you log out the source character.
 
-## New in recent versions
+## News
 
 <!-- neu:start (generated from CHANGELOG.md) -->
 
-**0.3.54 – 0.3.59** (2026-12-29)
-- Clearer layout: sync in three steps, characters as a table, options and settings in coloured sections
-- Size: macro grid and fixed widths now scale, every page and window can be adjusted
-- Global size under Settings, a page's own size takes priority
-- Short in-game guide in German and English: "?" in the title bar or under Settings
-- Craft macros: "Delete code" empties the whole rotation, with undo
+**Latest changes** (2026-12-29)
+- **New:** Target slot is outlined when dragging from the macro or actions menu, short in-game guide
+- **Improvements:** Clearer gear set list and interface, adjustable size per page and window
+- **Hotfix:** Fixed cut-off buttons and misaligned labels
 
 <!-- neu:ende -->
 

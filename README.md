@@ -89,6 +89,7 @@ Es entstehen normale Spiel-Makros. Sie laufen auch ohne das Plugin, und jeden Te
 ### Leisten bearbeiten
 
 - **Strg + Ziehen** verschiebt, tauscht oder entfernt Inhalte einer Leiste.
+- **Ziehen aus dem Spiel**, etwa aus dem Makro- oder Kommandomenü: Leiste und Zielfeld werden umrandet, auch bei geschlossenem Fenster. Abschaltbar unter „Anzeigen“ → „Optionen“.
 - **„Bearbeiten: an / aus“** in der Titelzeile bestimmt, ob die Leistensperre des Spiels beachtet wird.
 - **„Zurück“** nimmt bis zu 10 Änderungen an den Leisten zurück.
 
@@ -112,16 +113,14 @@ Es entstehen normale Spiel-Makros. Sie laufen auch ohne das Plugin, und jeden Te
 - **Beim Einloggen fragen:** meldet sich, wenn ein Char von der Quelle abweicht.
 - **Beim Ausloggen automatisch kopieren:** überträgt ohne Rückfrage, sobald du den Quell-Char ausloggst.
 
-## Neu in den letzten Versionen
+## Neuigkeiten
 
 <!-- neu:start (kommt automatisch aus CHANGELOG.md) -->
 
-**0.3.54 – 0.3.59** (29.12.2026)
-- Übersichtlicher: Sync in drei Schritten, Chars als Tabelle, Optionen und Einstellungen in farbigen Bereichen
-- Größe: Makroraster und feste Breiten wachsen jetzt mit, jede Seite und jedes Fenster ist einstellbar
-- Globale Größe unter Einstellungen, die eigene Größe einer Seite geht vor
-- Kurzanleitung im Spiel, deutsch und englisch: "?" in der Titelzeile oder unter Einstellungen
-- Craft-Makros: "Code löschen" leert die ganze Rotation, mit "Rückgängig"
+**Letzte Anpassungen** (29.12.2026)
+- **Neu:** Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel
+- **Verbesserungen:** Übersichtlichere Set-Liste und Oberfläche, Größe je Seite und Fenster einstellbar
+- **Hotfix:** Abgeschnittene Knöpfe und schiefe Beschriftungen korrigiert
 
 <!-- neu:ende -->
 
