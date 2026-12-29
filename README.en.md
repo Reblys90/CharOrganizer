@@ -31,7 +31,7 @@ The interface is German on a German game client and English on all others.
 
 ## First steps
 
-1. **Back up:** "Backup" → "Manage backups ..." → "Save as ZIP", then choose "all characters".
+1. **Back up:** "Backup" → "Chars", choose "Save as ...", click "All" and save.
 2. **Let it learn names:** log in once with each character, so the plugin shows names instead of folder numbers.
 3. **Pick a source:** under "Chars", set the character to copy from by default.
 
@@ -97,23 +97,20 @@ The result is a set of normal game macros. They work without the plugin, and you
 - **Ctrl + drag** moves, swaps or removes hotbar contents.
 - **Dragging from the game**, for example from the macro or actions menu: the bar and target slot are outlined, even with the window closed. Can be turned off under "HUD" → "Options".
 - **"Editing: on / off"** in the title bar decides whether the game's hotbar lock is respected.
-- **"Undo"** reverts up to 10 hotbar changes.
+- Hotbar changes are saved right away. **"Undo"** reverts up to 10 of them.
 
 ### Backup
 
-<a href="bilder/sicherung.png"><img src="bilder/sicherung.png" width="380" alt="Managing backups"></a><br>
-<sub>Example picture, click to enlarge</sub>
+Page "Chars": tick characters, choose what to back up and where to, then click the green button.
 
-1. List, save as ZIP or load again
-2. Back up the logged-in character now
-3. Choose what is backed up
-4. How many automatic backups are kept per character
-5. Tick several backups at once
-6. Delete the ticked ones
+- **in the plugin:** stays on this PC, for restoring quickly
+- **Save as ...:** a ZIP wherever you like, for example for another PC
+
+Under "Restore" on the same page you load either of them again. "Manage backups ..." lists all backups in the plugin, including the automatic ones: tick several at once, save them as a ZIP or delete them.
 
 ### Saving plugins and bringing them back
 
-For a new PC or a reinstall: "Backup" tab, pages "Save plugins" and "Bring back plugins". The list goes into a file, optionally also into the ZIP with all characters. Load it on the new PC, tick what is missing and install it all at once. Missing addresses are added after you confirm. Only confirm addresses you trust. "Check if still available" shows for each plugin whether it is still offered for the current Dalamud version. You can tick "Settings" for each plugin, the file then becomes a ZIP. They are read once and only written to your file. When you bring a plugin back, they are in place before it starts for the first time. On another PC you may have to choose folder paths in them again. Addresses and settings can contain personal access data, so don't share the file.
+For a new PC or a reinstall: "Backup" tab, page "Plugins". The list stays in the plugin or goes into a file with "Save as ...", optionally also into the ZIP with the characters. Load it on the new PC under "Restore", tick what is missing and install it all at once. Missing addresses are added after you confirm. Only confirm addresses you trust. "Check if still available" shows for each plugin whether it is still offered for the current Dalamud version. In the file you can tick "Settings" for each plugin, the file then becomes a ZIP. They are read once and only written to your file. When you bring a plugin back, they are in place before it starts for the first time. On another PC you may have to choose folder paths in them again. Addresses and settings can contain personal access data, so don't share the file.
 
 ### Settings
 
@@ -131,10 +128,10 @@ For a new PC or a reinstall: "Backup" tab, pages "Save plugins" and "Bring back 
 
 <!-- neu:start (generated from CHANGELOG.md) -->
 
-**Latest changes** (2026-12-29)
+**Latest changes** (2026-12-30)
 - **New:** In the "Backup" tab, save the list of installed Dalamud plugins and reinstall it with all addresses and, if you like, settings at one click on a new PC, with a check whether they are still available, show and hide hotbars in the plugin, also by right-click, fully usable in the Plugin Control tab, drag gear sets into another group and reorder groups, target slot is outlined when dragging from the macro or actions menu, short in-game guide
-- **Improvements:** Clearer gear set list and interface, adjustable size per page and window, "Set menus" tab removed (macros already created stay)
-- **Hotfix:** Outline when dragging from game windows now actually appears, fixed cut-off buttons and misaligned labels
+- **Improvements:** Backing up and restoring characters and plugins on one page each, in the plugin or as a file, hotbar changes are saved right away and can be reverted with "Undo", show macros now display the bar for 5 seconds by default, clearer gear set list and interface, adjustable size per page and window, "Set menus" tab removed (macros already created stay)
+- **Hotfix:** Single plugins can now really be ticked when bringing them back, outline when dragging from game windows now actually appears, fixed cut-off buttons and misaligned labels
 
 <!-- neu:ende -->
 

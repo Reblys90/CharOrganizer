@@ -29,7 +29,7 @@ Eine Kurzanleitung gibt es auch im Spiel: **?** in der Titelzeile oder „Einste
 
 ## Erste Schritte
 
-1. **Sichern:** „Sicherung“ → „Sicherungen verwalten …“ → „Als ZIP speichern“, dort „alle Chars“ wählen.
+1. **Sichern:** „Sicherung“ → „Chars“, dort „Speichern unter …“ wählen, auf „Alle“ klicken und speichern.
 2. **Namen lernen lassen:** Logge dich mit jedem Char einmal ein, dann zeigt das Plugin Namen statt Ordnernummern.
 3. **Quelle wählen:** Unter „Chars“ den Char voreinstellen, von dem kopiert werden soll.
 
@@ -95,23 +95,20 @@ Es entstehen normale Spiel-Makros. Sie laufen auch ohne das Plugin, und jeden Te
 - **Strg + Ziehen** verschiebt, tauscht oder entfernt Inhalte einer Leiste.
 - **Ziehen aus dem Spiel**, etwa aus dem Makro- oder Kommandomenü: Leiste und Zielfeld werden umrandet, auch bei geschlossenem Fenster. Abschaltbar unter „Anzeigen“ → „Optionen“.
 - **„Bearbeiten: an / aus“** in der Titelzeile bestimmt, ob die Leistensperre des Spiels beachtet wird.
-- **„Zurück“** nimmt bis zu 10 Änderungen an den Leisten zurück.
+- Änderungen an den Leisten sind sofort gespeichert. **„Rückgängig“** nimmt bis zu 10 davon zurück.
 
 ### Sicherung
 
-<a href="bilder/sicherung.png"><img src="bilder/sicherung.png" width="380" alt="Sicherungen verwalten"></a><br>
-<sub>Beispielbild, zum Vergrößern anklicken</sub>
+Seite „Chars“: Chars anhaken, wählen, was gesichert wird und wohin, dann auf den grünen Knopf klicken.
 
-1. Liste, als ZIP speichern oder wieder einspielen
-2. Eingeloggten Char sofort sichern
-3. Auswählen, was gesichert wird
-4. Wie viele automatische Sicherungen je Char bleiben
-5. Mehrere Sicherungen auf einmal anhaken
-6. Angehakte löschen
+- **im Plugin:** bleibt auf diesem PC, zum schnellen Zurückholen
+- **Speichern unter …:** eine ZIP an einem Ort deiner Wahl, zum Beispiel für einen anderen PC
+
+Unter „Zurückholen“ auf derselben Seite spielst du beides wieder ein. „Sicherungen verwalten …“ zeigt alle Sicherungen im Plugin, auch die automatischen: mehrere auf einmal anhaken, als ZIP speichern oder löschen.
 
 ### Plugins sichern und zurückholen
 
-Für PC-Wechsel oder Neuinstallation: Reiter „Sicherung“, Seiten „Plugins sichern“ und „Plugins zurückholen“. Die Liste landet in einer Datei, auf Wunsch auch in der ZIP mit allen Chars. Auf dem neuen PC laden, Fehlendes anhaken und auf einen Schlag installieren. Fehlende Adressen werden nach einer Rückfrage mit eingetragen. Bestätige nur Adressen, denen du vertraust. „Prüfen, ob noch verfügbar“ zeigt je Plugin, ob es für die aktuelle Dalamud-Version noch angeboten wird. Je Plugin kannst du „Einstellungen“ anhaken, dann wird es eine ZIP. Sie werden einmal gelesen und nur in deine Datei geschrieben. Beim Zurückholen liegen sie bereit, bevor das Plugin zum ersten Mal startet. Ordnerpfade darin musst du auf einem anderen PC eventuell neu wählen. Adressen und Einstellungen können persönliche Zugangsdaten enthalten, gib die Datei nicht weiter.
+Für PC-Wechsel oder Neuinstallation: Reiter „Sicherung“, Seite „Plugins“. Die Liste bleibt im Plugin oder landet mit „Speichern unter …“ in einer Datei, auf Wunsch auch in der ZIP mit den Chars. Auf dem neuen PC unter „Zurückholen“ laden, Fehlendes anhaken und auf einen Schlag installieren. Fehlende Adressen werden nach einer Rückfrage mit eingetragen. Bestätige nur Adressen, denen du vertraust. „Prüfen, ob noch verfügbar“ zeigt je Plugin, ob es für die aktuelle Dalamud-Version noch angeboten wird. In der Datei kannst du je Plugin „Einstellungen“ anhaken, dann wird es eine ZIP. Sie werden einmal gelesen und nur in deine Datei geschrieben. Beim Zurückholen liegen sie bereit, bevor das Plugin zum ersten Mal startet. Ordnerpfade darin musst du auf einem anderen PC eventuell neu wählen. Adressen und Einstellungen können persönliche Zugangsdaten enthalten, gib die Datei nicht weiter.
 
 ### Einstellungen
 
@@ -129,10 +126,10 @@ Für PC-Wechsel oder Neuinstallation: Reiter „Sicherung“, Seiten „Plugins 
 
 <!-- neu:start (kommt automatisch aus CHANGELOG.md) -->
 
-**Letzte Anpassungen** (29.12.2026)
+**Letzte Anpassungen** (30.12.2026)
 - **Neu:** Im Reiter "Sicherung" die Liste der installierten Dalamud-Plugins sichern und nach einem PC-Wechsel samt Adressen und auf Wunsch Einstellungen auf Knopfdruck wieder installieren, mit Prüfung, ob sie noch verfügbar sind, Leisten im Plugin ein- und ausblenden, auch per Rechtsklick, ganz im Reiter von Plugin Control bedienbar, Sets mit der Maus in eine andere Gruppe ziehen und Gruppen umordnen, Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel
-- **Verbesserungen:** Übersichtlichere Set-Liste und Oberfläche, Größe je Seite und Fenster einstellbar, Reiter "Set-Menüs" entfernt (angelegte Makros bleiben)
-- **Hotfix:** Umrandung beim Ziehen aus Spielfenstern erscheint jetzt auch wirklich, abgeschnittene Knöpfe und schiefe Beschriftungen korrigiert
+- **Verbesserungen:** Sichern und Zurückholen von Chars und Plugins auf je einer Seite, wahlweise im Plugin oder als Datei, Leistenänderungen sind sofort gespeichert und mit "Rückgängig" zurücknehmbar, Einblende-Makros zeigen die Leiste jetzt standardmäßig 5 Sekunden, Übersichtlichere Set-Liste und Oberfläche, Größe je Seite und Fenster einstellbar, Reiter "Set-Menüs" entfernt (angelegte Makros bleiben)
+- **Hotfix:** Einzelne Plugins lassen sich beim Zurückholen jetzt auch wirklich anhaken, Umrandung beim Ziehen aus Spielfenstern erscheint jetzt auch wirklich, abgeschnittene Knöpfe und schiefe Beschriftungen korrigiert
 
 <!-- neu:ende -->
 
