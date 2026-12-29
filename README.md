@@ -115,6 +115,10 @@ Es entstehen normale Spiel-Makros. Sie laufen auch ohne das Plugin, und jeden Te
 - **Beim Einloggen fragen:** meldet sich, wenn ein Char von der Quelle abweicht.
 - **Beim Ausloggen automatisch kopieren:** überträgt ohne Rückfrage, sobald du den Quell-Char ausloggst.
 
+## Alle Plugins von Reblys
+
+**[Zur Liste aller Plugins](https://github.com/Reblys90/PluginControl#alle-plugins-von-reblys)**, sie wird automatisch aktualisiert.
+
 ## Neuigkeiten
 
 <!-- neu:start (kommt automatisch aus CHANGELOG.md) -->

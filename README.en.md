@@ -117,6 +117,10 @@ The result is a set of normal game macros. They work without the plugin, and you
 - **Ask at login:** tells you when a character differs from the source.
 - **Copy automatically at logout:** copies without asking when you log out the source character.
 
+## All plugins by Reblys
+
+**[See the list of all plugins](https://github.com/Reblys90/PluginControl/blob/main/README.en.md#all-plugins-by-reblys)**, it is updated automatically.
+
 ## News
 
 <!-- neu:start (generated from CHANGELOG.md) -->
