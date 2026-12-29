@@ -44,8 +44,7 @@ The interface is German on a German game client and English on all others.
 | **HUD** | Show and hide hotbars, move, align and reshape hotbars and HUD elements with the mouse, save layout points |
 | **Macros** | Create bar, craft and class macros, sort and edit macros |
 | **Sets** | Sort gear sets and drag them between groups (**Sets** → **Groups** → **Manage groups**) |
-| **Backup** | Back up, restore, save as ZIP and load it on another PC |
-| **Plugins** | Save the list of installed Dalamud plugins and bring it back on a new PC |
+| **Backup** | Back up characters, restore them and load them on another PC, save installed Dalamud plugins and bring them back |
 
 Hide the tabs you don't need under "Settings". The global size is there too, and every page can have its own.
 
@@ -112,9 +111,9 @@ The result is a set of normal game macros. They work without the plugin, and you
 5. Tick several backups at once
 6. Delete the ticked ones
 
-### Plugins
+### Saving plugins and bringing them back
 
-For a new PC or a reinstall: "Plugins" tab. The list goes into a file, optionally also into the ZIP with all characters. Load it on the new PC, tick what is missing and install it all at once. Missing addresses are added after you confirm. Only confirm addresses you trust. "Check if still available" shows for each plugin whether it is still offered for the current Dalamud version. You can tick "Settings" for each plugin, the file then becomes a ZIP. They are read once and only written to your file. When you bring a plugin back, they are in place before it starts for the first time. On another PC you may have to choose folder paths in them again. Addresses and settings can contain personal access data, so don't share the file.
+For a new PC or a reinstall: "Backup" tab, pages "Save plugins" and "Bring back plugins". The list goes into a file, optionally also into the ZIP with all characters. Load it on the new PC, tick what is missing and install it all at once. Missing addresses are added after you confirm. Only confirm addresses you trust. "Check if still available" shows for each plugin whether it is still offered for the current Dalamud version. You can tick "Settings" for each plugin, the file then becomes a ZIP. They are read once and only written to your file. When you bring a plugin back, they are in place before it starts for the first time. On another PC you may have to choose folder paths in them again. Addresses and settings can contain personal access data, so don't share the file.
 
 ### Settings
 
@@ -133,7 +132,7 @@ For a new PC or a reinstall: "Plugins" tab. The list goes into a file, optionall
 <!-- neu:start (generated from CHANGELOG.md) -->
 
 **Latest changes** (2026-12-29)
-- **New:** Save the list of installed Dalamud plugins and reinstall it with all addresses and, if you like, settings at one click on a new PC, with a check whether they are still available, show and hide hotbars in the plugin, also by right-click, fully usable in the Plugin Control tab, drag gear sets into another group and reorder groups, target slot is outlined when dragging from the macro or actions menu, short in-game guide
+- **New:** In the "Backup" tab, save the list of installed Dalamud plugins and reinstall it with all addresses and, if you like, settings at one click on a new PC, with a check whether they are still available, show and hide hotbars in the plugin, also by right-click, fully usable in the Plugin Control tab, drag gear sets into another group and reorder groups, target slot is outlined when dragging from the macro or actions menu, short in-game guide
 - **Improvements:** Clearer gear set list and interface, adjustable size per page and window, "Set menus" tab removed (macros already created stay)
 - **Hotfix:** Outline when dragging from game windows now actually appears, fixed cut-off buttons and misaligned labels
 

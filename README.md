@@ -42,8 +42,7 @@ Eine Kurzanleitung gibt es auch im Spiel: **?** in der Titelzeile oder „Einste
 | **Anzeigen** | Leisten ein- und ausblenden, Leisten und HUD-Elemente mit der Maus verschieben, ausrichten und in der Form ändern, Zwischenstände speichern |
 | **Makros** | Leisten-, Craft- und Klassen-Makros anlegen, Makros sortieren und bearbeiten |
 | **Sets** | Ausrüstungssets sortieren und mit der Maus zwischen Gruppen verschieben (**Sets** → **Gruppen** → **Gruppen verwalten**) |
-| **Sicherung** | Sichern, wiederherstellen, als ZIP speichern und auf einem anderen PC einspielen |
-| **Plugins** | Liste der installierten Dalamud-Plugins sichern und nach einem PC-Wechsel zurückholen |
+| **Sicherung** | Chars sichern, wiederherstellen und auf einem anderen PC einspielen, installierte Dalamud-Plugins sichern und zurückholen |
 
 Reiter, die du nicht brauchst, blendest du unter „Einstellungen“ aus. Dort stellst du auch die Größe für alles ein, jede Seite kann zusätzlich ihre eigene haben.
 
@@ -110,9 +109,9 @@ Es entstehen normale Spiel-Makros. Sie laufen auch ohne das Plugin, und jeden Te
 5. Mehrere Sicherungen auf einmal anhaken
 6. Angehakte löschen
 
-### Plugins
+### Plugins sichern und zurückholen
 
-Für PC-Wechsel oder Neuinstallation: Reiter „Plugins“. Die Liste landet in einer Datei, auf Wunsch auch in der ZIP mit allen Chars. Auf dem neuen PC laden, Fehlendes anhaken und auf einen Schlag installieren. Fehlende Adressen werden nach einer Rückfrage mit eingetragen. Bestätige nur Adressen, denen du vertraust. „Prüfen, ob noch verfügbar“ zeigt je Plugin, ob es für die aktuelle Dalamud-Version noch angeboten wird. Je Plugin kannst du „Einstellungen“ anhaken, dann wird es eine ZIP. Sie werden einmal gelesen und nur in deine Datei geschrieben. Beim Zurückholen liegen sie bereit, bevor das Plugin zum ersten Mal startet. Ordnerpfade darin musst du auf einem anderen PC eventuell neu wählen. Adressen und Einstellungen können persönliche Zugangsdaten enthalten, gib die Datei nicht weiter.
+Für PC-Wechsel oder Neuinstallation: Reiter „Sicherung“, Seiten „Plugins sichern“ und „Plugins zurückholen“. Die Liste landet in einer Datei, auf Wunsch auch in der ZIP mit allen Chars. Auf dem neuen PC laden, Fehlendes anhaken und auf einen Schlag installieren. Fehlende Adressen werden nach einer Rückfrage mit eingetragen. Bestätige nur Adressen, denen du vertraust. „Prüfen, ob noch verfügbar“ zeigt je Plugin, ob es für die aktuelle Dalamud-Version noch angeboten wird. Je Plugin kannst du „Einstellungen“ anhaken, dann wird es eine ZIP. Sie werden einmal gelesen und nur in deine Datei geschrieben. Beim Zurückholen liegen sie bereit, bevor das Plugin zum ersten Mal startet. Ordnerpfade darin musst du auf einem anderen PC eventuell neu wählen. Adressen und Einstellungen können persönliche Zugangsdaten enthalten, gib die Datei nicht weiter.
 
 ### Einstellungen
 
@@ -131,7 +130,7 @@ Für PC-Wechsel oder Neuinstallation: Reiter „Plugins“. Die Liste landet in 
 <!-- neu:start (kommt automatisch aus CHANGELOG.md) -->
 
 **Letzte Anpassungen** (29.12.2026)
-- **Neu:** Liste der installierten Dalamud-Plugins sichern und nach einem PC-Wechsel samt Adressen und auf Wunsch Einstellungen auf Knopfdruck wieder installieren, mit Prüfung, ob sie noch verfügbar sind, Leisten im Plugin ein- und ausblenden, auch per Rechtsklick, ganz im Reiter von Plugin Control bedienbar, Sets mit der Maus in eine andere Gruppe ziehen und Gruppen umordnen, Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel
+- **Neu:** Im Reiter "Sicherung" die Liste der installierten Dalamud-Plugins sichern und nach einem PC-Wechsel samt Adressen und auf Wunsch Einstellungen auf Knopfdruck wieder installieren, mit Prüfung, ob sie noch verfügbar sind, Leisten im Plugin ein- und ausblenden, auch per Rechtsklick, ganz im Reiter von Plugin Control bedienbar, Sets mit der Maus in eine andere Gruppe ziehen und Gruppen umordnen, Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel
 - **Verbesserungen:** Übersichtlichere Set-Liste und Oberfläche, Größe je Seite und Fenster einstellbar, Reiter "Set-Menüs" entfernt (angelegte Makros bleiben)
 - **Hotfix:** Umrandung beim Ziehen aus Spielfenstern erscheint jetzt auch wirklich, abgeschnittene Knöpfe und schiefe Beschriftungen korrigiert
 
