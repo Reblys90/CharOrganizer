@@ -44,11 +44,12 @@ The interface is German on a German game client and English on all others.
 
 Hide the tabs you don't need under "Settings". The global size is there too, and every page can have its own.
 
-The pictures show the German interface, the English one has the same layout.
+The example pictures show the German interface, the English one has the same layout. Details may differ from the current version.
 
 ### Sync
 
-![Sync, single selection](bilder/sync.png)
+<a href="bilder/sync.png"><img src="bilder/sync.png" width="380" alt="Sync, single selection"></a><br>
+<sub>Example picture, click to enlarge</sub>
 
 1. Source: a character, a template or a backup
 2. Target: the character that receives everything
@@ -58,7 +59,8 @@ The pictures show the German interface, the English one has the same layout.
 
 ### Craft macros
 
-![Editing a craft macro](bilder/craft-makros.png)
+<a href="bilder/craft-makros.png"><img src="bilder/craft-makros.png" width="240" alt="Editing a craft macro"></a><br>
+<sub>Example picture, click to enlarge</sub>
 
 1. Paste a rotation or delete the whole code
 2. View: all in one or by parts
@@ -77,7 +79,8 @@ The result is a set of normal game macros. They work without the plugin, and you
 
 ### Sorting macros
 
-![Sorting macros](bilder/makros-sortieren.png)
+<a href="bilder/makros-sortieren.png"><img src="bilder/makros-sortieren.png" width="380" alt="Sorting macros"></a><br>
+<sub>Example picture, click to enlarge</sub>
 
 1. What happens when the target slot is already in use
 2. Take macros from the source
@@ -93,7 +96,8 @@ The result is a set of normal game macros. They work without the plugin, and you
 
 ### Backup
 
-![Managing backups](bilder/sicherung.png)
+<a href="bilder/sicherung.png"><img src="bilder/sicherung.png" width="380" alt="Managing backups"></a><br>
+<sub>Example picture, click to enlarge</sub>
 
 1. List, save as ZIP or load again
 2. Back up the logged-in character now

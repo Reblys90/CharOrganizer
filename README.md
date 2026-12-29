@@ -42,9 +42,12 @@ Eine Kurzanleitung gibt es auch im Spiel: **?** in der Titelzeile oder „Einste
 
 Reiter, die du nicht brauchst, blendest du unter „Einstellungen“ aus. Dort stellst du auch die Größe für alles ein, jede Seite kann zusätzlich ihre eigene haben.
 
+Die Bilder sind Beispiele, Einzelheiten können in der aktuellen Version anders aussehen.
+
 ### Sync
 
-![Sync, Einzelauswahl](bilder/sync.png)
+<a href="bilder/sync.png"><img src="bilder/sync.png" width="380" alt="Sync, Einzelauswahl"></a><br>
+<sub>Beispielbild, zum Vergrößern anklicken</sub>
 
 1. Quelle: ein Char, eine Vorlage oder eine Sicherung
 2. Ziel: der Char, der alles bekommt
@@ -54,7 +57,8 @@ Reiter, die du nicht brauchst, blendest du unter „Einstellungen“ aus. Dort s
 
 ### Craft-Makros
 
-![Craft-Makro bearbeiten](bilder/craft-makros.png)
+<a href="bilder/craft-makros.png"><img src="bilder/craft-makros.png" width="240" alt="Craft-Makro bearbeiten"></a><br>
+<sub>Beispielbild, zum Vergrößern anklicken</sub>
 
 1. Rotation einfügen oder den ganzen Code löschen
 2. Ansicht: alles am Stück oder nach Teilen
@@ -73,7 +77,8 @@ Es entstehen normale Spiel-Makros. Sie laufen auch ohne das Plugin, und jeden Te
 
 ### Makros sortieren
 
-![Makros sortieren](bilder/makros-sortieren.png)
+<a href="bilder/makros-sortieren.png"><img src="bilder/makros-sortieren.png" width="380" alt="Makros sortieren"></a><br>
+<sub>Beispielbild, zum Vergrößern anklicken</sub>
 
 1. Was passiert, wenn das Zielfeld schon belegt ist
 2. Makros von der Quelle übernehmen
@@ -89,7 +94,8 @@ Es entstehen normale Spiel-Makros. Sie laufen auch ohne das Plugin, und jeden Te
 
 ### Sicherung
 
-![Sicherungen verwalten](bilder/sicherung.png)
+<a href="bilder/sicherung.png"><img src="bilder/sicherung.png" width="380" alt="Sicherungen verwalten"></a><br>
+<sub>Beispielbild, zum Vergrößern anklicken</sub>
 
 1. Liste, als ZIP speichern oder wieder einspielen
 2. Eingeloggten Char sofort sichern
