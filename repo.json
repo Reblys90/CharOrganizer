@@ -3,8 +3,8 @@
     "Author": "R3BLY5",
     "Name": "Char Organizer",
     "InternalName": "HotbarCopyCharSync",
-    "AssemblyVersion": "0.3.59.0",
-    "Description": "Bringt Ordnung in deine Charaktere: Leisten, Makros, HUD und Ausrüstungssets verwalten, abgleichen und sichern. Mit Craft- und Klassen-Makros, frei wählbaren Makrosymbolen und Reitern, die du nach Bedarf ausblendest.\n\nEN: Keep your characters tidy: manage, sync and back up hotbars, macros, HUD and gear sets. Includes crafting and class macros, custom macro icons and tabs you can hide.\n\nBefehle / Commands: /charorg, /phcs",
+    "AssemblyVersion": "0.3.59.4",
+    "Description": "Bringt Ordnung in deine Charaktere: Leisten, Makros, HUD und Ausrüstungssets verwalten, abgleichen und sichern. Mit Craft- und Klassen-Makros, frei wählbaren Makrosymbolen und Reitern, die du nach Bedarf ausblendest.\n\nEN: Keep your characters tidy: manage, sync and back up hotbars, macros, HUD and gear sets. Includes crafting and class macros, custom macro icons and tabs you can hide.\n\nBefehle / Commands: /charorg",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
@@ -50,11 +50,11 @@
       "char organizer",
       "hotbar copy"
     ],
-    "Changelog": "- README: Installation auch über das Menü im Spiel, Einstellungen erklärt, Neuerungen je Version; dieselben stehen im Plugin-Installer\n\nEN:\n- README: installation through the in-game menu, settings explained, news per version; also shown in the plugin installer",
-    "RepoUrl": "https://github.com/Reblys90/PHCS-Test",
-    "IconUrl": "https://raw.githubusercontent.com/Reblys90/PHCS-Test/main/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Reblys90/PHCS-Test/main/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Reblys90/PHCS-Test/main/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Reblys90/PHCS-Test/main/latest.zip"
+    "Changelog": "",
+    "RepoUrl": "https://github.com/Reblys90/CharOrganizer",
+    "IconUrl": "https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/latest.zip"
   }
 ]

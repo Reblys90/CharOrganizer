@@ -13,11 +13,11 @@ Dalamud-Plugin für FINAL FANTASY XIV, das Ordnung in deine Charaktere bringt: L
 1. Im Spiel mit **Esc** das Systemmenü öffnen und **Dalamud-Einstellungen** wählen (oder `/xlsettings` eingeben). Dort in den Reiter **Experimentell** gehen, auf Englisch „Experimental“.
 2. Unter **Drittanbieter-Quellen** („Custom Plugin Repositories“) diese Adresse eintragen, mit **+** hinzufügen und speichern:
    ```
-   https://raw.githubusercontent.com/Reblys90/PHCS-Test/main/repo.json
+   https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/repo.json
    ```
 3. Im Systemmenü **Dalamud Plugins** wählen (oder `/xlplugins` eingeben), nach **Char Organizer** suchen und installieren.
 
-**Öffnen:** im Plugin-Installer unter „Installierte Plugins“ bei Char Organizer auf den Knopf zum Öffnen klicken, oder `/charorg` bzw. `/phcs` eingeben.
+**Öffnen:** im Plugin-Installer unter „Installierte Plugins“ bei Char Organizer auf den Knopf zum Öffnen klicken, oder `/charorg` eingeben.
 
 **Aktualisieren:** im Plugin-Installer auf „Plugins aktualisieren“ klicken.
 
@@ -69,43 +69,18 @@ Es entstehen normale Spiel-Makros. Sie laufen auch ohne das Plugin, und jeden Te
 
 <!-- neu:start (kommt automatisch aus CHANGELOG.md) -->
 
-**0.3.59**
-- README: Installation auch über das Menü im Spiel, Einstellungen erklärt, Neuerungen je Version; dieselben stehen im Plugin-Installer
-
-**0.3.58**
+**0.3.54 – 0.3.59** (29.12.2026)
+- Übersichtlicher: Sync in drei Schritten, Chars als Tabelle, Optionen und Einstellungen in farbigen Bereichen
 - Größe: Makroraster und feste Breiten wachsen jetzt mit, jede Seite und jedes Fenster ist einstellbar
 - Globale Größe unter Einstellungen, die eigene Größe einer Seite geht vor
-
-**0.3.57**
-- Anleitung: Einführung, Reiter und Unterreiter einzeln aufklappbar
-
-**0.3.56**
 - Kurzanleitung im Spiel, deutsch und englisch: "?" in der Titelzeile oder unter Einstellungen
-- Neues Plugin-Bild
-
-**0.3.55**
-- Zusätze "Experimental" und "Alpha" entfernt, README auf Deutsch und Englisch
-
-**0.3.54**
 - Craft-Makros: "Code löschen" leert die ganze Rotation, mit "Rückgängig"
-
-**0.3.53**
-- Craft-Makros: "Prüfen und aufräumen" erledigt unnötige Zeilen, unpassende Zeilen und Übersetzung in einem Durchgang
-
-**0.3.52**
-- Craft-Makros: unnötige Zeilen auch je Teil löschen; "Rückgängig" gilt auch für entfernte Teile
-
-**0.3.51**
-- Craft-Makros: "Unnötige Zeilen löschen" wirkt mit einem Klick, "Auswählen" zeigt die Liste; auch die Trennzeile --- lässt sich löschen
-
-**0.3.50**
-- Symbolauswahl: Reiter "Scheine" nur noch mit Scheinen, getrennt nach Handwerker, Sammler und Himmelsstadt
 
 <!-- neu:ende -->
 
 ## Fehler oder Wunsch?
 
-Bitte als [Issue](https://github.com/Reblys90/PHCS-Test/issues) melden, am besten mit Versionsnummer und Bild.
+Bitte als [Issue](https://github.com/Reblys90/CharOrganizer/issues) melden, am besten mit Versionsnummer und Bild.
 
 ---
 

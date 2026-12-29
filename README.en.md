@@ -13,11 +13,11 @@ A Dalamud plugin for FINAL FANTASY XIV that keeps your characters tidy: manage h
 1. Press **Esc** in game to open the system menu and choose **Dalamud Settings** (or type `/xlsettings`). Go to the **Experimental** tab.
 2. Under **Custom Plugin Repositories**, enter this address, add it with **+** and save:
    ```
-   https://raw.githubusercontent.com/Reblys90/PHCS-Test/main/repo.json
+   https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/repo.json
    ```
 3. Choose **Dalamud Plugins** in the system menu (or type `/xlplugins`), search for **Char Organizer** and install it.
 
-**Open:** in the plugin installer under "Installed Plugins", click the open button at Char Organizer, or type `/charorg` or `/phcs`.
+**Open:** in the plugin installer under "Installed Plugins", click the open button at Char Organizer, or type `/charorg`.
 
 **Update:** click "Update plugins" in the plugin installer.
 
@@ -71,43 +71,18 @@ The result is a set of normal game macros. They work without the plugin, and you
 
 <!-- neu:start (generated from CHANGELOG.md) -->
 
-**0.3.59**
-- README: installation through the in-game menu, settings explained, news per version; also shown in the plugin installer
-
-**0.3.58**
+**0.3.54 – 0.3.59** (2026-12-29)
+- Clearer layout: sync in three steps, characters as a table, options and settings in coloured sections
 - Size: macro grid and fixed widths now scale, every page and window can be adjusted
 - Global size under Settings, a page's own size takes priority
-
-**0.3.57**
-- Guide: introduction, tabs and sub-tabs fold out individually
-
-**0.3.56**
 - Short in-game guide in German and English: "?" in the title bar or under Settings
-- New plugin icon
-
-**0.3.55**
-- "Experimental" and "Alpha" labels removed, README in German and English
-
-**0.3.54**
-- "Delete code" empties the whole rotation, with undo
-
-**0.3.53**
-- "Check and clean up" handles unneeded lines, unfitting lines and translation in one go
-
-**0.3.52**
-- Delete unneeded lines per part too; undo also covers removed parts
-
-**0.3.51**
-- "Delete unneeded lines" works with one click, "Choose" shows the list; the --- separator can be deleted too
-
-**0.3.50**
-- Icon picker: "Scrips" tab with scrips only, grouped by crafter, gatherer and Firmament
+- Craft macros: "Delete code" empties the whole rotation, with undo
 
 <!-- neu:ende -->
 
 ## Bug or idea?
 
-Please open an [issue](https://github.com/Reblys90/PHCS-Test/issues), ideally with the version number and a screenshot.
+Please open an [issue](https://github.com/Reblys90/CharOrganizer/issues), ideally with the version number and a screenshot.
 
 ---
 
