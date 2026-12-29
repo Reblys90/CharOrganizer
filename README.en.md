@@ -122,7 +122,7 @@ The result is a set of normal game macros. They work without the plugin, and you
 **Latest changes** (2026-12-29)
 - **New:** Target slot is outlined when dragging from the macro or actions menu, short in-game guide
 - **Improvements:** Clearer gear set list and interface, adjustable size per page and window
-- **Hotfix:** Fixed cut-off buttons and misaligned labels
+- **Hotfix:** Outline when dragging from game windows now actually appears, fixed cut-off buttons and misaligned labels
 
 <!-- neu:ende -->
 

@@ -120,7 +120,7 @@ Es entstehen normale Spiel-Makros. Sie laufen auch ohne das Plugin, und jeden Te
 **Letzte Anpassungen** (29.12.2026)
 - **Neu:** Zielfeld wird beim Ziehen aus dem Makro- oder Kommandomenü umrandet, Kurzanleitung im Spiel
 - **Verbesserungen:** Übersichtlichere Set-Liste und Oberfläche, Größe je Seite und Fenster einstellbar
-- **Hotfix:** Abgeschnittene Knöpfe und schiefe Beschriftungen korrigiert
+- **Hotfix:** Umrandung beim Ziehen aus Spielfenstern erscheint jetzt auch wirklich, abgeschnittene Knöpfe und schiefe Beschriftungen korrigiert
 
 <!-- neu:ende -->
 
