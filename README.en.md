@@ -13,11 +13,11 @@ A Dalamud plugin for FINAL FANTASY XIV that keeps your characters tidy: manage h
 1. Press **Esc** in game to open the system menu and choose **Dalamud Settings** (or type `/xlsettings`). Go to the **Experimental** tab.
 2. Under **Custom Plugin Repositories**, enter this address, add it with **+** and save:
    ```
-   https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/repo.json
+   https://raw.githubusercontent.com/Reblys90/PluginControl/main/repo.json
    ```
 3. Choose **Dalamud Plugins** in the system menu (or type `/xlplugins`), search for **Char Organizer** and install it.
 
-> **One address for everything:** this address shows [all plugins by Reblys](https://github.com/Reblys90/CharOrganizer/blob/main/README.en.md#all-plugins-by-reblys) in the installer, new ones too. Each can be installed on its own. With [Plugin Control](https://github.com/Reblys90/PluginControl) you can manage them all in one place, they appear there automatically.
+> **One address for everything:** this address shows [all plugins by Reblys](https://github.com/Reblys90/PluginControl/blob/main/README.en.md#all-plugins-by-reblys) in the installer, new ones too. Each can be installed on its own. With [Plugin Control](https://github.com/Reblys90/PluginControl) you can manage them all in one place, they appear there automatically.
 
 **Open:** in the plugin installer under "Installed Plugins", click the open button at Char Organizer, or type `/charorg`.
 

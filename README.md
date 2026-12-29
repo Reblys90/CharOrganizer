@@ -13,7 +13,7 @@ Dalamud-Plugin für FINAL FANTASY XIV, das Ordnung in deine Charaktere bringt: L
 1. Im Spiel mit **Esc** das Systemmenü öffnen und **Dalamud-Einstellungen** wählen (oder `/xlsettings` eingeben). Dort in den Reiter **Experimentell** gehen, auf Englisch „Experimental“.
 2. Unter **Drittanbieter-Quellen** („Custom Plugin Repositories“) diese Adresse eintragen, mit **+** hinzufügen und speichern:
    ```
-   https://raw.githubusercontent.com/Reblys90/CharOrganizer/main/repo.json
+   https://raw.githubusercontent.com/Reblys90/PluginControl/main/repo.json
    ```
 3. Im Systemmenü **Dalamud Plugins** wählen (oder `/xlplugins` eingeben), nach **Char Organizer** suchen und installieren.
 
