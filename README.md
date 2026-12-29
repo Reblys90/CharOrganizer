@@ -42,7 +42,27 @@ Eine Kurzanleitung gibt es auch im Spiel: **?** in der Titelzeile oder „Einste
 
 Reiter, die du nicht brauchst, blendest du unter „Einstellungen“ aus. Dort stellst du auch die Größe für alles ein, jede Seite kann zusätzlich ihre eigene haben.
 
+### Sync
+
+![Sync, Einzelauswahl](bilder/sync.png)
+
+1. Quelle: ein Char, eine Vorlage oder eine Sicherung
+2. Ziel: der Char, der alles bekommt
+3. Auswählen, was kopiert wird
+4. Vorschau: was beim Ziel ersetzt wird
+5. Kopieren starten
+
 ### Craft-Makros
+
+![Craft-Makro bearbeiten](bilder/craft-makros.png)
+
+1. Rotation einfügen oder den ganzen Code löschen
+2. Ansicht: alles am Stück oder nach Teilen
+3. Einzelnen Teil entfernen
+4. Fertige Makros mit Zeilenzahl, Klick auf das Symbol ändert es
+5. Auf Wunsch gleich auf eine Leiste legen
+6. Rotation für Teamcraft kopieren
+7. Makros im Spiel anlegen
 
 - Rotation aus der Zwischenablage einfügen, zum Beispiel aus Teamcraft. Namen aus anderen Spielsprachen werden übersetzt.
 - „Prüfen und aufräumen“ entfernt Überschriften, Leerzeilen und fremden Text. Bei unpassenden Zeilen wirst du gefragt.
@@ -51,11 +71,32 @@ Reiter, die du nicht brauchst, blendest du unter „Einstellungen“ aus. Dort s
 
 Es entstehen normale Spiel-Makros. Sie laufen auch ohne das Plugin, und jeden Teil drückst du selbst.
 
+### Makros sortieren
+
+![Makros sortieren](bilder/makros-sortieren.png)
+
+1. Was passiert, wenn das Zielfeld schon belegt ist
+2. Makros von der Quelle übernehmen
+3. Makros mit der Maus verschieben, Rechtsklick ändert das Symbol
+4. Angeklicktes Makro direkt bearbeiten
+5. Änderung speichern oder verwerfen
+
 ### Leisten bearbeiten
 
 - **Strg + Ziehen** verschiebt, tauscht oder entfernt Inhalte einer Leiste.
 - **„Bearbeiten: an / aus“** in der Titelzeile bestimmt, ob die Leistensperre des Spiels beachtet wird.
 - **„Zurück“** nimmt bis zu 10 Änderungen an den Leisten zurück.
+
+### Sicherung
+
+![Sicherungen verwalten](bilder/sicherung.png)
+
+1. Liste, als ZIP speichern oder wieder einspielen
+2. Eingeloggten Char sofort sichern
+3. Auswählen, was gesichert wird
+4. Wie viele automatische Sicherungen je Char bleiben
+5. Mehrere Sicherungen auf einmal anhaken
+6. Angehakte löschen
 
 ### Einstellungen
 

@@ -44,7 +44,29 @@ The interface is German on a German game client and English on all others.
 
 Hide the tabs you don't need under "Settings". The global size is there too, and every page can have its own.
 
+The pictures show the German interface, the English one has the same layout.
+
+### Sync
+
+![Sync, single selection](bilder/sync.png)
+
+1. Source: a character, a template or a backup
+2. Target: the character that receives everything
+3. Choose what is copied
+4. Preview: what will be replaced on the target
+5. Start copying
+
 ### Craft macros
+
+![Editing a craft macro](bilder/craft-makros.png)
+
+1. Paste a rotation or delete the whole code
+2. View: all in one or by parts
+3. Remove a single part
+4. Finished macros with line count, click the icon to change it
+5. Place them on a hotbar right away if you like
+6. Copy the rotation for Teamcraft
+7. Create the macros in game
 
 - Paste a rotation from the clipboard, for example from Teamcraft. Names from other game languages are translated.
 - "Check and clean up" removes headings, blank lines and stray text. You are asked about lines that don't fit.
@@ -53,11 +75,32 @@ Hide the tabs you don't need under "Settings". The global size is there too, and
 
 The result is a set of normal game macros. They work without the plugin, and you press each part yourself.
 
+### Sorting macros
+
+![Sorting macros](bilder/makros-sortieren.png)
+
+1. What happens when the target slot is already in use
+2. Take macros from the source
+3. Move macros with the mouse, right-click changes the icon
+4. Edit the selected macro directly
+5. Save or discard the change
+
 ### Editing hotbars
 
 - **Ctrl + drag** moves, swaps or removes hotbar contents.
 - **"Editing: on / off"** in the title bar decides whether the game's hotbar lock is respected.
 - **"Undo"** reverts up to 10 hotbar changes.
+
+### Backup
+
+![Managing backups](bilder/sicherung.png)
+
+1. List, save as ZIP or load again
+2. Back up the logged-in character now
+3. Choose what is backed up
+4. How many automatic backups are kept per character
+5. Tick several backups at once
+6. Delete the ticked ones
 
 ### Settings
 
